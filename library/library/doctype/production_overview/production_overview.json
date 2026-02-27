@@ -1,0 +1,258 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:{MM}Production{##}",
+ "creation": "2026-02-19 10:29:19.009560",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "inputs_section",
+  "opening_entry",
+  "production_date",
+  "plant",
+  "production_ethanol",
+  "production_ena",
+  "target_production",
+  "alcohol_production",
+  "spent_wash_available_in_lakhs",
+  "column_break_qvfq",
+  "average_starch_from_fcidfgmaize",
+  "ethanol_recovery_fci",
+  "ethanol_recovery_dfg",
+  "ethanole_recovery_maize",
+  "steam_through_prds_ton",
+  "steam_through_turbineton",
+  "steam_fuel_ration_combine",
+  "steam_cost_per_ton",
+  "calculations_section",
+  "total_production",
+  "capacity_achieved",
+  "total_capacity_till_date",
+  "total_production_till_date",
+  "capacity_utilization",
+  "loss_in_month",
+  "avg_per_day_loss",
+  "steam_avg_hour",
+  "steam_cost_per_bl",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "inputs_section",
+   "fieldtype": "Section Break",
+   "label": "Inputs"
+  },
+  {
+   "default": "0",
+   "fieldname": "opening_entry",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Opening Entry",
+   "reqd": 1
+  },
+  {
+   "fieldname": "production_date",
+   "fieldtype": "Date",
+   "label": "Production Date"
+  },
+  {
+   "fieldname": "plant",
+   "fieldtype": "Link",
+   "label": "Plant",
+   "options": "Branch"
+  },
+  {
+   "fieldname": "production_ena",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Production ENA",
+   "reqd": 1
+  },
+  {
+   "fieldname": "target_production",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Target Production",
+   "reqd": 1
+  },
+  {
+   "fieldname": "alcohol_production",
+   "fieldtype": "Percent",
+   "label": "Alcohol Percentage"
+  },
+  {
+   "fieldname": "spent_wash_available_in_lakhs",
+   "fieldtype": "Int",
+   "label": "Spent Wash Available (In Lakhs)"
+  },
+  {
+   "fieldname": "average_starch_from_fcidfgmaize",
+   "fieldtype": "Data",
+   "label": "Average Starch From FCI/DFG/Maize"
+  },
+  {
+   "fieldname": "ethanol_recovery_fci",
+   "fieldtype": "Float",
+   "label": "Ethanol Recovery FCI"
+  },
+  {
+   "fieldname": "ethanole_recovery_maize",
+   "fieldtype": "Float",
+   "label": "Ethanole Recovery Maize"
+  },
+  {
+   "fieldname": "steam_through_turbineton",
+   "fieldtype": "Float",
+   "label": "Steam Through Turbine (TON)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "steam_fuel_ration_combine",
+   "fieldtype": "Float",
+   "label": "Steam Fuel Ration (Combine)"
+  },
+  {
+   "fieldname": "steam_cost_per_ton",
+   "fieldtype": "Float",
+   "label": "Steam Cost Per Ton",
+   "reqd": 1
+  },
+  {
+   "fieldname": "calculations_section",
+   "fieldtype": "Section Break",
+   "label": "Calculations"
+  },
+  {
+   "default": "0",
+   "fieldname": "capacity_utilization",
+   "fieldtype": "Float",
+   "label": "Capacity utilization",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "loss_in_month",
+   "fieldtype": "Float",
+   "label": "Loss In Month",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_qvfq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Production_Overview",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "production_ethanol",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Production Ethanol",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "capacity_achieved",
+   "fieldtype": "Percent",
+   "label": "Capacity Achieved",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "steam_avg_hour",
+   "fieldtype": "Float",
+   "label": "Steam Avg Boiler Load Per Hour",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ethanol_recovery_dfg",
+   "fieldtype": "Float",
+   "label": "Ethanol Recovery DFG"
+  },
+  {
+   "fieldname": "steam_through_prds_ton",
+   "fieldtype": "Float",
+   "label": "Steam Through PRDS (Ton)",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "total_capacity_till_date",
+   "fieldtype": "Float",
+   "label": "Total Capacity Month Till Date",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "total_production_till_date",
+   "fieldtype": "Float",
+   "label": "Total Production Month Till Date",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "avg_per_day_loss",
+   "fieldtype": "Float",
+   "label": "Average Per Day Loss In Month",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "steam_cost_per_bl",
+   "fieldtype": "Float",
+   "label": "Steam Cost Per BL",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "total_production",
+   "fieldtype": "Float",
+   "label": "Total Production",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-02-21 13:49:30.634653",
+ "modified_by": "Administrator",
+ "module": "library",
+ "name": "Production_Overview",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
